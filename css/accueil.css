@@ -19,3 +19,18 @@
   margin: 0 auto 2rem auto;
   line-height: 1.6;
 }
+.btn-catalogue {
+  display: inline-block;
+  background-color: #e09f3e;
+  color: #1a1a1a;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0.9rem 1.8rem;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-catalogue:hover {
+  background-color: #f4b942;
+  transform: translateY(-2px);
+}
