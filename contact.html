@@ -1,26 +1,19 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initialscale=1.0">
-<title>Contact</title>
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-<header>
-<nav>
-<ul>
-<li><a href="index.html">Accueil</a></li>
-<li><a href="catalogue.html">Catalogue</a></li>
-<li><a href="contact.html">Contact</a></li>
-</ul>
-</nav>
-</header>
 <main>
-<h1>Contact</h1>
+  <h1>Contactez-nous</h1>
+  <p>Une question sur nos produits ? Écrivez-nous.</p>
+
+  <form id="formContact" novalidate>
+    <label for="nom">Nom</label>
+    <input type="text" id="nom" name="nom" placeholder="Votre nom">
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="exemple@mail.com">
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" placeholder="Votre message"></textarea>
+
+    <p id="retour" class="retour"></p>
+
+    <button type="submit">Envoyer</button>
+  </form>
 </main>
-<footer>
-<p>&copy; 2026 Boutique Afrique Style</p>
-</footer>
-</body>
-</html>
