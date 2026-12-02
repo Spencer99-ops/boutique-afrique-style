@@ -1,0 +1,30 @@
+main > section[aria-label="Nos produits"] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1.5rem;
+}
+
+main > section[aria-label="Nos produits"] article {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid #dedede;
+  border-radius: 0.5rem;
+}
+
+main > section[aria-label="Nos produits"] img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background-color: #f5f5f5;
+}
+
+main > section[aria-label="Nos produits"] h2 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+main > section[aria-label="Nos produits"] p {
+  margin: 0;
+  font-weight: 700;
+}
