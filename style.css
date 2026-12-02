@@ -1,0 +1,66 @@
+/* Mise en forme de la page contact */
+#formContact {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #fff8f0;
+  border: 1px solid #e0c9a6;
+  border-radius: 8px;
+}
+
+#formContact label {
+  font-weight: bold;
+}
+
+#formContact input,
+#formContact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+#formContact input:focus,
+#formContact textarea:focus {
+  outline: none;
+  border-color: #d2691e;
+}
+
+#formContact button {
+  padding: 12px;
+  background-color: #d2691e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#formContact button:hover {
+  background-color: #a0522d;
+}
+
+/* Messages de retour */
+.retour {
+  min-height: 1.2em;
+  margin: 0;
+  font-weight: bold;
+}
+
+.retour.erreur {
+  color: #c0392b;
+}
+
+.retour.succes {
+  color: #27ae60;
+}
+
+/* Champ invalide */
+#formContact .invalide {
+  border-color: #c0392b;
+  background-color: #fdecea;
+}
