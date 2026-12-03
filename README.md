@@ -6,7 +6,7 @@
 
 Le projet est réalisé en HTML et CSS. Pour le consulter localement, ouvrez `index.html` dans un navigateur.
 
-## Membres du projet
+## Membres du projet Git & Github
 
 
 | Membre | Rôle / contributions |
