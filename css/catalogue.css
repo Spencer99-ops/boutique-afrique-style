@@ -27,4 +27,38 @@ main > section[aria-label="Nos produits"] h2 {
 main > section[aria-label="Nos produits"] p {
   margin: 0;
   font-weight: 700;
+  color: #8b4513;
+  font-size: 1.2rem;
+}
+
+.add-to-cart {
+  display: block;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #e09f3e 0%, #d48e2e 100%);
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.add-to-cart:hover {
+  background: linear-gradient(135deg, #f4b942 0%, #e09f3e 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.add-to-cart:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.add-to-cart:focus {
+  outline: 2px solid #e09f3e;
+  outline-offset: 2px;
 }
